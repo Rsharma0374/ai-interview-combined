@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ai-interview-combined}/ai-interview-frontend",
+            "name": "Debug AIInterviewAssistant (ai-interview-frontend)",
+            "target": "AIInterviewAssistant",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AIInterviewAssistant (ai-interview-frontend)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ai-interview-combined}/ai-interview-frontend",
+            "name": "Release AIInterviewAssistant (ai-interview-frontend)",
+            "target": "AIInterviewAssistant",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AIInterviewAssistant (ai-interview-frontend)"
+        }
+    ]
+}

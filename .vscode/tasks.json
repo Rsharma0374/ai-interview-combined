@@ -1,0 +1,45 @@
+{
+    // ⌘⇧B runs the default build task: build the signed .app and open it.
+    // Use these instead of the Swift "Debug/Release AIInterviewAssistant" launch configurations when
+    // you need voice input: those start the bare executable, which macOS blocks from the microphone
+    // and speech recognition.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run AI Interview Assistant (.app)",
+            "type": "shell",
+            "command": "./scripts/run-app.sh",
+            "options": { "cwd": "${workspaceFolder}/ai-interview-frontend" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": "$swiftc",
+            "presentation": { "reveal": "always", "panel": "shared", "clear": true }
+        },
+        {
+            "label": "Run AI Interview Assistant (.app, debug build)",
+            "type": "shell",
+            "command": "./scripts/run-app.sh --debug",
+            "options": { "cwd": "${workspaceFolder}/ai-interview-frontend" },
+            "group": "build",
+            "problemMatcher": "$swiftc",
+            "presentation": { "reveal": "always", "panel": "shared", "clear": true }
+        },
+        {
+            "label": "Run AI Interview Assistant (.app) with logs",
+            "type": "shell",
+            "command": "./scripts/run-app.sh --logs",
+            "options": { "cwd": "${workspaceFolder}/ai-interview-frontend" },
+            "group": "build",
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": { "reveal": "always", "panel": "dedicated" }
+        },
+        {
+            "label": "Test AI Interview Assistant",
+            "type": "shell",
+            "command": "./scripts/test.sh",
+            "options": { "cwd": "${workspaceFolder}/ai-interview-frontend" },
+            "group": { "kind": "test", "isDefault": true },
+            "problemMatcher": "$swiftc"
+        }
+    ]
+}
